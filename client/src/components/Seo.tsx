@@ -11,7 +11,7 @@ export default function Seo({
     <Helmet>
       <title>{title}</title>
       {description ? <meta name="description" content={description} /> : null}
-      <meta name="theme-color" content="#0b1020" />
+      <meta name="theme-color" content="#060912" />
     </Helmet>
   );
 }

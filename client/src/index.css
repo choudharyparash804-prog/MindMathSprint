@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Audiowide&family=Manrope:wght@300;400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -10,9 +10,9 @@
   --font-serif: ui-serif, Georgia, serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
     "Courier New", monospace;
-  --font-display: "Audiowide", system-ui;
+  --font-display: "Outfit", system-ui;
 
-  /* Premium dark fintech + gaming palette (space-separated HSL) */
+  /* Premium dark fintech + edtech palette (space-separated HSL) */
   --background: 225 36% 6%;
   --foreground: 210 40% 98%;
 

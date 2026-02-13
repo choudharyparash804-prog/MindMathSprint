@@ -14,19 +14,19 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="MathSprint India — Mental Math Arena"
-        description="Practice, Daily Challenge, Speed Test, and Topic Practice. Build streaks and crush your high score."
+        title="MathSprint — Professional Mental Math Prep"
+        description="The gold standard for competitive exam mental math. Practice, Daily Challenge, and Speed Tests."
       />
 
       <AppShell
         headline={
           <span>
-            Your <span className="text-primary">streak</span> is your currency.
+            Precision is <span className="text-primary font-bold">everything</span>.
           </span>
         }
         subhead={
           <span>
-            Pick a mode, lock a difficulty, and chase the cleanest answers under pressure.
+            The fastest way to master mental arithmetic for SSC, Banking, and Railways. Choose your focus area and build speed.
           </span>
         }
         rightSlot={
