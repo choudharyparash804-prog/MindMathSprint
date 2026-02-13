@@ -1,0 +1,79 @@
+Create a modern, production-ready Mental Math Practice Web App for Indian competitive exam students (SSC CGL, CHSL, Banking, Railway, UPSC Prelims etc).
+
+App Name: “MathSprint India”
+
+CORE FEATURES:
+
+1. Question Engine:
+- Generate random arithmetic questions dynamically.
+- Operations: +, -, ×, ÷, %, square, cube, average, ratio, simplification.
+- Include BODMAS rule based questions.
+- Difficulty Levels:
+  - Beginner (simple 2-digit operations)
+  - Intermediate (BODMAS, percentage, mixed operations)
+  - Advanced (time-based multi-step BODMAS expressions)
+
+2. Multiple Choice System:
+- Each question must have 4 options (A, B, C, D).
+- Options auto-generated including 3 smart wrong answers.
+- On tapping option:
+   - Selected box should animate (scale + glow effect).
+   - Correct = green glow animation.
+   - Wrong = red shake animation.
+   - Show correct answer briefly.
+- Next question auto-load with smooth transition.
+
+3. Timer System:
+- Per question timer (10–30 sec depending on level).
+- Show countdown animation circle.
+- Add total score tracking.
+
+4. UI/UX Requirements:
+- Ultra-modern, dynamic UI.
+- Dark Mode (default) + Light Mode toggle.
+- Glassmorphism / Neumorphism style cards.
+- Smooth transitions & micro animations.
+- Dynamic background gradient animation.
+- Responsive design (Mobile + Desktop).
+- No boring static layout.
+- Option buttons should feel premium and interactive.
+
+5. Gamification:
+- Score counter.
+- Streak counter.
+- Accuracy percentage.
+- Sound effects (correct / wrong subtle sound).
+- Motivational message after streak (e.g., “Speed Beast 🔥”)
+
+6. Extra Pro Features:
+- Daily Challenge mode.
+- Practice by topic mode.
+- Speed Test Mode (60 sec rapid fire).
+- Show performance summary at end.
+- Local storage to save high score.
+
+7. Tech Stack:
+- Use React (Vite setup).
+- TailwindCSS for styling.
+- Framer Motion for animations.
+- Fully structured clean component architecture.
+- No backend required (use local state).
+- Clean folder structure.
+- Commented code.
+
+8. Design Style:
+- Inspired by modern fintech + gaming UI.
+- Smooth hover effects.
+- Animated gradient background.
+- Rounded cards.
+- Modern typography.
+- Professional level UI.
+
+IMPORTANT:
+- Code must be clean and modular.
+- Do not use basic HTML look.
+- Make it look like a startup-level product.
+- Add small micro-interactions everywhere.
+- Make UI dynamic so users never feel bored.
+
+End result should feel like India’s top mental math app for competitive exams.
